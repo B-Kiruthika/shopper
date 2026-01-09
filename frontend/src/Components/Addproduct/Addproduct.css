@@ -1,0 +1,124 @@
+
+
+.add-product {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 900px; 
+    padding: 40px;
+    margin: 30px auto; 
+    border-radius: 12px;
+    background: #ffffff; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+.addproduct-itemfield {
+    width: 100%;
+    margin-bottom: 20px; 
+    color: #444; 
+    font-size: 16px;
+}
+
+.addproduct-itemfield p {
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.addproduct-itemfield input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 50px;
+    border-radius: 8px; 
+    padding-left: 15px;
+    border: 1px solid #e0e0e0; 
+    outline: none;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    font-size: 16px; 
+    transition: border-color 0.3s ease;
+}
+
+.addproduct-itemfield input:focus {
+    border-color: #ff4141; 
+}
+
+.addproduct-price {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.addproduct-price .addproduct-itemfield {
+    flex: 1; 
+}
+
+.add-product-selector {
+    padding: 10px 15px;
+    width: 200px; 
+    height: 50px;
+    font-size: 16px;
+    color: #444;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    cursor: pointer;
+    outline: none;
+    appearance: none; 
+}
+
+.addproduct-thumnail-img {
+    height: 150px; 
+    width: 150px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin: 10px 0;
+    border: 2px dashed #ccc; 
+    cursor: pointer;
+    transition: border-color 0.3s ease;
+}
+
+.addproduct-thumnail-img:hover {
+    border-color: #ff4141;
+}
+
+.addproduct-btn {
+    margin-top: 30px;
+    width: 200px;
+    height: 50px;
+    border-radius: 8px;
+    background: #ff4141;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+   
+}
+
+.addproduct-btn:hover {
+    background: #e32b2b;
+}
+
+.addproduct-btn:active {
+    transform: scale(0.98);
+}
+
+@media(max-width: 800px) {
+    .add-product {
+        padding: 20px;
+        margin: 20px;
+    }
+    .addproduct-price {
+        flex-direction: column; 
+        gap: 0;
+    }
+    .addproduct-price .addproduct-itemfield {
+        margin-bottom: 20px;
+    }
+    .addproduct-btn {
+        width: 100%;
+    }
+    .add-product-selector {
+        width: 100%;
+    }
+}
